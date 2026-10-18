@@ -1,0 +1,52 @@
+name: Backend checks
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      CI: "true"
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: finpilot_test
+          POSTGRES_USER: finpilot_test
+          POSTGRES_PASSWORD: ci_only_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U finpilot_test -d finpilot_test"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.1"
+          python-version: "3.13"
+      - run: uv sync --frozen
+      - name: Start private MinIO test storage
+        run: |
+          docker run -d --name finpilot-test-minio \
+            -p 9000:9000 \
+            -e MINIO_ROOT_USER=finpilot_test \
+            -e MINIO_ROOT_PASSWORD=ci_minio_test_secret \
+            minio/minio:RELEASE.2025-09-07T16-13-09Z server /data
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://localhost:9000/minio/health/ready; then exit 0; fi
+            sleep 1
+          done
+          docker logs finpilot-test-minio
+          exit 1
+      - run: uv run ruff check src migrations tests
+      - run: uv run ruff format --check src migrations tests
+      - run: uv run python -m compileall -q src migrations
+      - run: uv run alembic upgrade head
+        env:
+          DATABASE_URL: postgresql+asyncpg://finpilot_test:ci_only_password@localhost:5432/finpilot_test
+      - run: uv run pytest -q
+        env:
+          TEST_POSTGRES_URL: postgresql+asyncpg://finpilot_test:ci_only_password@localhost:5432/finpilot_test
+          TEST_S3_ENDPOINT_URL: http://localhost:9000
+          TEST_S3_ACCESS_KEY_ID: finpilot_test
+          TEST_S3_SECRET_ACCESS_KEY: ci_minio_test_secret
+          TEST_S3_BUCKET: finpilot-test-documents

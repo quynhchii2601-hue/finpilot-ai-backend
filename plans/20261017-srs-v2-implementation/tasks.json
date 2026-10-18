@@ -1,0 +1,1527 @@
+{
+  "schemaVersion": 1,
+  "hydrationStatus": "not_hydrated",
+  "reason": "TaskCreate/TaskList khÃ´ng cÃ³ trong session; Ä‘Ã¢y lÃ  persistent backlog, chÆ°a táº¡o session tasks.",
+  "created": "2026-10-17",
+  "tasks": [
+    {
+      "id": "P01",
+      "subject": "Gates, contracts vÃ  ná»n táº£ng",
+      "activeForm": "Äang Gates, contracts vÃ  ná»n táº£ng",
+      "status": "completed",
+      "description": "Deliverables/acceptance: phase-01-contracts-foundation.md",
+      "addBlockedBy": [
+        "P01.4"
+      ],
+      "metadata": {
+        "phase": 1,
+        "priority": "P0",
+        "effort": "6â€“10 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-01-contracts-foundation.md",
+        "completionEvidence": "reports/phase-01-implementation.md"
+      }
+    },
+    {
+      "id": "P01.1",
+      "subject": "Thá»±c hiá»‡n P01 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P01 bÆ°á»›c 1",
+      "status": "completed",
+      "description": "Inventory má»i method/path Â§35: schemas, error envelope, business scope, P0/P1/P2 owner; Decimal-string/timezone/date, bounded pagination, request ID, 202+job URL, expected_version/409, Idempotency-Key/digest.",
+      "addBlockedBy": [],
+      "metadata": {
+        "phase": 1,
+        "priority": "P0",
+        "effort": "6â€“10 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-01-contracts-foundation.md",
+        "step": 1,
+        "critical": false,
+        "completionEvidence": "reports/phase-01-implementation.md"
+      }
+    },
+    {
+      "id": "P01.2",
+      "subject": "Thá»±c hiá»‡n P01 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P01 bÆ°á»›c 2",
+      "status": "completed",
+      "description": "Bá»• sung contracts SRS cáº§n nhÆ°ng Â§35 thiáº¿u: verify/reset password/MFA, dashboard/profile, notifications/read, document download/history/reprocess; ghi rÃµ supplementary APIs.",
+      "addBlockedBy": [
+        "P01.1"
+      ],
+      "metadata": {
+        "phase": 1,
+        "priority": "P0",
+        "effort": "6â€“10 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-01-contracts-foundation.md",
+        "step": 2,
+        "critical": true,
+        "completionEvidence": "reports/phase-01-implementation.md"
+      }
+    },
+    {
+      "id": "P01.3",
+      "subject": "Thá»±c hiá»‡n P01 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P01 bÆ°á»›c 3",
+      "status": "completed",
+      "description": "Alembic tÄƒng dáº§n, khÃ´ng sá»­a 0001; legacy transactions giá»¯ riÃªng/unassigned; v1 khÃ´ng Ä‘á»c Ä‘Æ°á»£c. KhÃ´ng suy owner/account/journal tá»« income/expense. Táº¯t v0 business routes á»Ÿ production v1 hoáº·c tÃ¡ch demo service/database.",
+      "addBlockedBy": [
+        "P01.2"
+      ],
+      "metadata": {
+        "phase": 1,
+        "priority": "P0",
+        "effort": "6â€“10 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-01-contracts-foundation.md",
+        "step": 3,
+        "critical": false,
+        "completionEvidence": "reports/phase-01-implementation.md"
+      }
+    },
+    {
+      "id": "P01.4",
+      "subject": "Thá»±c hiá»‡n P01 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P01 bÆ°á»›c 4",
+      "status": "completed",
+      "description": "Ghi owner, Ä‘iá»u kiá»‡n Ä‘Ã³ng vÃ  phase Ã¡p dá»¥ng cho G1â€“G7; chÆ°a cáº§n Ä‘Ã³ng má»i gate Ä‘á»ƒ hoÃ n táº¥t foundation. G1 cháº·n accounting rules/templates, khÃ´ng cháº·n auth. Chuáº©n hÃ³a quy trÃ¬nh supported catalogs vÃ  golden dataset. LÃªn káº¿ hoáº¡ch sinh client FE trong P09/G6 tá»« OpenAPI tháº­t sau khi schemas Ä‘Æ°á»£c implement; khÃ´ng generate tá»« routes má»¥c tiÃªu. Ghi nháº­n PG persistent jobs/outbox lÃ  phÆ°Æ¡ng Ã¡n Æ°u tiÃªn, chÆ°a triá»ƒn khai worker á»Ÿ P01.",
+      "addBlockedBy": [
+        "P01.3"
+      ],
+      "metadata": {
+        "phase": 1,
+        "priority": "P0",
+        "effort": "6â€“10 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-01-contracts-foundation.md",
+        "step": 4,
+        "critical": true,
+        "completionEvidence": "reports/phase-01-implementation.md"
+      }
+    },
+    {
+      "id": "P02",
+      "subject": "Auth, MFA vÃ  business isolation",
+      "activeForm": "Äang Auth, MFA vÃ  business isolation",
+      "status": "completed",
+      "description": "Deliverables/acceptance: phase-02-auth-business.md",
+      "addBlockedBy": [
+        "P02.4"
+      ],
+      "metadata": {
+        "phase": 2,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-02-auth-business.md",
+        "completionEvidence": "reports/phase-02-progress.md; reports/p02-p03-acceptance-2026-10-18.md; 139 passed, 0 skipped on PostgreSQL 17.11"
+      }
+    },
+    {
+      "id": "P02.1",
+      "subject": "Thá»±c hiá»‡n P02 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P02 bÆ°á»›c 1",
+      "status": "completed",
+      "description": "Táº¡o users/sessions/email verification/password_reset_tokens/access/onboarding_progress; email unique chuáº©n hÃ³a. Password hash adapter há»— trá»£ Python3.13; reset/verify tokens hash, single-use, expiry.",
+      "addBlockedBy": [
+        "P01"
+      ],
+      "metadata": {
+        "phase": 2,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-02-auth-business.md",
+        "step": 1,
+        "critical": false,
+        "partialEvidence": [
+          "0002_auth_business schema and ORM foundation",
+          "Argon2id/password/token/TOTP primitives",
+          "three-role permission matrix and exhaustive tests"
+        ],
+        "remaining": [
+          "deliver/reset and verification token workflows"
+        ],
+        "completionEvidence": "reports/phase-02-progress.md; 139 passed, 0 skipped on PostgreSQL 17.11"
+      }
+    },
+    {
+      "id": "P02.2",
+      "subject": "Thá»±c hiá»‡n P02 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P02 bÆ°á»›c 2",
+      "status": "completed",
+      "description": "Implement register/login/logout/refresh/me/forgot/reset/verify. Refresh rotation/reuse detection, logout/reset revoke sessions; rate-limit IP+identifier Ä‘a process, chá»‘ng account enumeration; security audit.",
+      "addBlockedBy": [
+        "P02.1"
+      ],
+      "metadata": {
+        "phase": 2,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-02-auth-business.md",
+        "step": 2,
+        "critical": false,
+        "partialEvidence": [
+          "JWT RS256 access issue and validation; server-side session lookup for access revocation",
+          "register/login/logout/me APIs; opaque refresh rotation and replay family revocation; audit events",
+          "tests/test_auth_api.py integration flow",
+          "email verification and password reset token consume APIs with encrypted transactional email outbox",
+          "database-backed HMAC rate limits by normalized identifier and client IP",
+          "tests cover verification/reset replay, reset session revocation, forgot-password response equality and 429 throttling",
+          "atomic DB rate-limit reservations before password verification; scoped outbound limits and stale-window cleanup",
+          "reset tokens are single-use, prior tokens invalidated, password reset and login serialized on user row",
+          "tests cover expiry, resend/reset token invalidation, outbound throttling, and session revocation"
+        ],
+        "remaining": [
+          "email outbox delivery worker/provider with retry and dead-letter behavior",
+          "MFA challenge integration with login flow",
+          "PostgreSQL concurrency tests for refresh, reset, and rate-limit reservations"
+        ],
+        "completionEvidence": "reports/phase-02-progress.md; 139 passed, 0 skipped on PostgreSQL 17.11"
+      }
+    },
+    {
+      "id": "P02.3",
+      "subject": "Thá»±c hiá»‡n P02 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P02 bÆ°á»›c 3",
+      "status": "completed",
+      "description": "MFA enrollment/challenge/recovery vÃ  step-up trÆ°á»›c báº­t automation quan trá»ng; seed encrypted, recovery codes hash; mail port + test adapter + provider gate G3.",
+      "addBlockedBy": [
+        "P02.2"
+      ],
+      "metadata": {
+        "phase": 2,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-02-auth-business.md",
+        "step": 3,
+        "critical": true,
+        "partialEvidence": [
+          "MFA enroll/confirm/login challenge/recovery/step-up/disable APIs; encrypted TOTP seed and hashed single-use recovery codes",
+          "MFA requires dedicated MFA_ENCRYPTION_KEY; enrollment/disable revokes existing sessions; session-bound step-up gates FULL_AUTO consent",
+          "Remaining: mail delivery adapter/worker/provider; PostgreSQL concurrency and deployment gates"
+        ],
+        "completionEvidence": "reports/phase-02-progress.md; 139 passed, 0 skipped on PostgreSQL 17.11"
+      }
+    },
+    {
+      "id": "P02.4",
+      "subject": "Thá»±c hiá»‡n P02 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P02 bÆ°á»›c 4",
+      "status": "completed",
+      "description": "Business create/current/update allowed fields + onboarding draft atomic; kiá»ƒm quyá»n má»i nested resource/job/export/object/notification, cross-business FK. Support admin khÃ´ng tá»± cÃ³ quyá»n háº¡ch toÃ¡n.",
+      "addBlockedBy": [
+        "P02.3"
+      ],
+      "metadata": {
+        "phase": 2,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-02-auth-business.md",
+        "step": 4,
+        "critical": true,
+        "completionEvidence": "reports/phase-02-progress.md; 139 passed, 0 skipped on PostgreSQL 17.11"
+      }
+    },
+    {
+      "id": "P03",
+      "subject": "Cáº¥u hÃ¬nh, opening vÃ  onboarding",
+      "activeForm": "Äang Cáº¥u hÃ¬nh, opening vÃ  onboarding",
+      "status": "in_progress",
+      "description": "Deliverables/acceptance: phase-03-onboarding-accounting-config.md",
+      "addBlockedBy": [
+        "P03.finalize"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "partialEvidence": [
+          "Onboarding status/draft and automation settings foundation delivered; accounting catalog/opening blocked by G1/G2 and P04"
+        ],
+        "remaining": [
+          "accountant approval for G1 regime/COA/report templates and G2 rounding/fiscal decisions",
+          "P04 ledger posting before atomic idempotent opening confirmation and onboarding completion"
+        ]
+      }
+    },
+    {
+      "id": "P03.1",
+      "subject": "Thá»±c hiá»‡n P03 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P03 bÆ°á»›c 1",
+      "status": "in_progress",
+      "description": "G1/G2 chá»‘t regime/chart/base currency/rounding/period/report vá»›i accountant; chá»‰ expose implemented/tested catalog; unsupported currency/regime bá»‹ tá»« chá»‘i.",
+      "addBlockedBy": [
+        "P02"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "step": 1,
+        "critical": false,
+        "partialEvidence": "0008_accounting_opening schema, versioned config/catalog, Decimal/VND, fiscal-period locking, CSV/XLSX DRAFT opening and tests; G1 business rules pending accountant approval; 139 passed, 0 skipped"
+      }
+    },
+    {
+      "id": "P03.2",
+      "subject": "Thá»±c hiá»‡n P03 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P03 bÆ°á»›c 2",
+      "status": "in_progress",
+      "description": "Build config versions/allowed edits/account hierarchy/fiscal date validation; khÃ´ng sá»­a version Ä‘Ã£ dÃ¹ng trÃªn posted data hoáº·c tá»± há»“i tá»‘ config.",
+      "addBlockedBy": [
+        "P03.1"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "step": 2,
+        "critical": false,
+        "partialEvidence": "0008_accounting_opening schema, versioned config/catalog, Decimal/VND, fiscal-period locking, CSV/XLSX DRAFT opening and tests; G1 business rules pending accountant approval; 139 passed, 0 skipped"
+      }
+    },
+    {
+      "id": "P03.3",
+      "subject": "Thá»±c hiá»‡n P03 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P03 bÆ°á»›c 3",
+      "status": "in_progress",
+      "description": "CSV/XLSX opening import dry-run row errors, precision/scale/amount caps, account active, Debit=Credit; row/file cap, zip-bomb/formula/external link protection. KhÃ´ng Ä‘oÃ¡n opening tá»« hÃ³a Ä‘Æ¡n.",
+      "addBlockedBy": [
+        "P03.2"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "step": 3,
+        "critical": false,
+        "partialEvidence": "0008_accounting_opening schema, versioned config/catalog, Decimal/VND, fiscal-period locking, CSV/XLSX DRAFT opening and tests; G1 business rules pending accountant approval; 139 passed, 0 skipped"
+      }
+    },
+    {
+      "id": "P03.4",
+      "subject": "Thá»±c hiá»‡n P03 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P03 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "Confirm opening unique business+scope, gá»i engine04 má»™t láº§n; sau confirm cáº¥m PUT sá»­a, corrections dÃ¹ng journal liÃªn káº¿t audit. Zero opening pháº£i xÃ¡c nháº­n rÃµ.",
+      "addBlockedBy": [
+        "P03.3",
+        "P04"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "step": 4,
+        "critical": false
+      }
+    },
+    {
+      "id": "P03.5",
+      "subject": "Thá»±c hiá»‡n P03 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P03 bÆ°á»›c 5",
+      "status": "in_progress",
+      "description": "Default HUMAN_IN_THE_LOOP, auto_post_enabled=false; user chá»n mode explicit + consent version/time/user; FULL_AUTO lÆ°u mode selection/consent pending capability; chá»‰ enable auto sau MFA+policy07 ready. Complete onboarding atomic khi Ä‘á»§ business/config/opening/mode; draft resume.",
+      "addBlockedBy": [
+        "P03.4"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "8â€“13 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md",
+        "step": 5,
+        "critical": true,
+        "partialEvidence": [
+          "HITL defaults; consented FULL_AUTO mode selection/history/audit implemented with Owner+recent MFA; auto_post_enabled remains false until P07 policy"
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "subject": "Accounting Engine, posting vÃ  GL/TB",
+      "activeForm": "Äang Accounting Engine, posting vÃ  GL/TB",
+      "status": "in_progress",
+      "description": "Deliverables/acceptance: phase-04-ledger-posting.md",
+      "addBlockedBy": [
+        "P04.6"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.1",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 1",
+      "status": "in_progress",
+      "description": "Model journal/lines/posting_records/adjustments; debit xor credit/nonnegative/active account/cÃ¹ng business/config/ká»³; tá»•ng Debit=Credit. State DRAFT/REVIEW_REQUIRED/APPROVED/POSTED/REJECTED/REVERSED; posting_method AUTO/MANUAL_APPROVAL tÃ¡ch actor SYSTEM/USER.",
+      "addBlockedBy": [
+        "P03.foundation"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 1,
+        "critical": false,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.2",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 2",
+      "status": "in_progress",
+      "description": "KhÃ³a toÃ n cá»¥c: business automation/config gateâ†’fiscal_periodâ†’semantic source identityâ†’suggestion/review/journal (UUID sort náº¿u nhiá»u rows). Mode/settings/pause/config changes vÃ  close dÃ¹ng cÃ¹ng protocol. Trong transaction Ä‘á»c láº¡i onboarding/mode/policy/source/account/approval revisions trÆ°á»›c ghi.",
+      "addBlockedBy": [
+        "P04.1"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 2,
+        "critical": true,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.3",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 3",
+      "status": "in_progress",
+      "description": "Unique receipt business+operation+Idempotency-Key vá»›i canonical payload digest: same hash replay response, khÃ¡c hash 409. Unique semantic business+source_type+source_id+operation_kind+allocation chá»‘ng hai keys cÃ¹ng nghiá»‡p vá»¥; khÃ´ng unique document tuyá»‡t Ä‘á»‘i vÃ¬ má»™t chá»©ng tá»« cÃ³ nhiá»u nghiá»‡p vá»¥ há»£p lá»‡.",
+      "addBlockedBy": [
+        "P04.2"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 3,
+        "critical": false,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.4",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 4",
+      "status": "in_progress",
+      "description": "Atomic lines+posting_record+audit+outbox; fault rollback toÃ n bá»™; commit rá»“i máº¥t response retry tráº£ journal cÅ©. DB guard ngÄƒn UPDATE/DELETE posted header/lines vÃ  audit; runtime role khÃ´ng táº¯t guard; no direct AI/router/repository alternate posting.",
+      "addBlockedBy": [
+        "P04.3"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 4,
+        "critical": true,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.5",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 5",
+      "status": "in_progress",
+      "description": "Reversal/correction approved/reference, ká»³ má»Ÿ, unique reversal identity, locks original; khÃ´ng rewrite amount. Period close dÃ¹ng shared period lock, validate consistency/audit, block future posting; reopen chÆ°a há»— trá»£ khi chÆ°a Ä‘áº·c táº£.",
+      "addBlockedBy": [
+        "P04.4"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 5,
+        "critical": true,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P04.6",
+      "subject": "Thá»±c hiá»‡n P04 bÆ°á»›c 6",
+      "activeForm": "Äang thá»±c hiá»‡n P04 bÆ°á»›c 6",
+      "status": "in_progress",
+      "description": "GL/TB/journal list business+period/pagination/drilldown; opening Ä‘Ãºng má»™t láº§n, reversal giá»¯ original. Derived snapshots cÃ³ cutoff/rebuild vÃ  reconciliation, khÃ´ng thÃ nh source of truth thá»© hai.",
+      "addBlockedBy": [
+        "P04.5"
+      ],
+      "metadata": {
+        "phase": 4,
+        "priority": "P0",
+        "effort": "15â€“24 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-04-ledger-posting.md",
+        "step": 6,
+        "critical": false,
+        "progressReport": "reports/phase-04-progress-2026-10-18.md",
+        "acceptanceStatus": "not_accepted_g1_g2_and_integration_gaps"
+      }
+    },
+    {
+      "id": "P05",
+      "subject": "Chá»©ng tá»«, storage vÃ  jobs/outbox",
+      "activeForm": "Äang Chá»©ng tá»«, storage vÃ  jobs/outbox",
+      "status": "in_progress",
+      "description": "Deliverables/acceptance: phase-05-documents-jobs.md",
+      "addBlockedBy": [
+        "P05.acceptance"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "implementationStatus": "present; shared extraction/cleanup scope remains open",
+        "acceptanceStatus": "pending real PostgreSQL/MinIO execution",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md"
+      }
+    },
+    {
+      "id": "P05.1",
+      "subject": "Thá»±c hiá»‡n P05 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P05 bÆ°á»›c 1",
+      "status": "in_progress",
+      "description": "Upload init/complete nhiá»u file; business-scoped random keys, checksum, expiry, byte/page/row caps, MIME sniffing PDF/XML/PNG/JPG. KhÃ´ng tin client completion Ä‘Ã£ scan.",
+      "addBlockedBy": [
+        "P02",
+        "P04"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "step": 1,
+        "critical": false,
+        "implementationStatus": "present; shared extraction/cleanup scope remains open",
+        "acceptanceStatus": "pending real PostgreSQL/MinIO execution",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md"
+      }
+    },
+    {
+      "id": "P05.2",
+      "subject": "Thá»±c hiá»‡n P05 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P05 bÆ°á»›c 2",
+      "status": "in_progress",
+      "description": "Malware scanner fail-closed; XML XXE off, zip/PDF bomb/resource caps, unsupported encrypted files reject. Private bucket encryption; authorized signed download TTL; orphan/quarantine cleanup theo G5.",
+      "addBlockedBy": [
+        "P05.1"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "step": 2,
+        "critical": false,
+        "implementationStatus": "present; shared extraction/cleanup scope remains open",
+        "acceptanceStatus": "pending real PostgreSQL/MinIO execution",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md"
+      }
+    },
+    {
+      "id": "P05.3",
+      "subject": "Thá»±c hiá»‡n P05 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P05 bÆ°á»›c 3",
+      "status": "in_progress",
+      "description": "Persist documents/files/versions/extracted/duplicate_checks; checksum exact + nghiá»‡p vá»¥ supplier/tax/invoice/date/amount. KhÃ´ng auto-delete duplicate; resolution cÃ³ audit; source data vÃ  original tÃ¡ch riÃªng.",
+      "addBlockedBy": [
+        "P05.2"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "step": 3,
+        "critical": false,
+        "implementationStatus": "present; shared extraction/cleanup scope remains open",
+        "acceptanceStatus": "pending real PostgreSQL/MinIO execution",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md"
+      }
+    },
+    {
+      "id": "P05.4",
+      "subject": "Thá»±c hiá»‡n P05 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P05 bÆ°á»›c 4",
+      "status": "in_progress",
+      "description": "Atomic records+job+outbox; dispatcher recover crash/dedupe consumer; claim SKIP LOCKED, leases/reclaim/DLQ/manual retry audited. GET jobs/history/source links; PATCH expected_version invalidates stale suggestion/review/decision.",
+      "addBlockedBy": [
+        "P05.3"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "step": 4,
+        "critical": true,
+        "implementationStatus": "present; shared extraction/cleanup scope remains open",
+        "acceptanceStatus": "pending real PostgreSQL/MinIO execution",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md"
+      }
+    },
+    {
+      "id": "P05.5",
+      "subject": "Thá»±c hiá»‡n P05 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P05 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "Paid AI provider attempts, ambiguity/cost and AI output provenance deferred P06; not implemented by P05 preparation worker. Original scope remains pending until P06 integration.",
+      "addBlockedBy": [
+        "P06.1"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“16 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 5,
+        "critical": false,
+        "implementationStatus": "deferred P06",
+        "acceptanceStatus": "pending P06 provider/extraction integration",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md",
+        "deferredFrom": "P05 checklist step 5; retained ID for history"
+      }
+    },
+    {
+      "id": "P06",
+      "subject": "Structured extraction vÃ  AI suggestions",
+      "activeForm": "Äang Structured extraction vÃ  AI suggestions",
+      "status": "pending",
+      "description": "Deliverables/acceptance: phase-06-extraction-suggestions.md",
+      "addBlockedBy": [
+        "P06.5"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md"
+      }
+    },
+    {
+      "id": "P06.1",
+      "subject": "Thá»±c hiá»‡n P06 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P06 bÆ°á»›c 1",
+      "status": "pending",
+      "description": "Define extraction DTO fields Â§13 + line items/tax/currency; missing=null+warning, no hallucination; arithmetic consistency deterministic; unreliable fields flagged.",
+      "addBlockedBy": [
+        "P03.finalize",
+        "P04",
+        "P05"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 1,
+        "critical": false
+      }
+    },
+    {
+      "id": "P06.2",
+      "subject": "Thá»±c hiá»‡n P06 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P06 bÆ°á»›c 2",
+      "status": "pending",
+      "description": "XML parse/validate; PDF/image OCR page caps/provider capabilities G3. Náº¿u contract binary OCR cÅ© khÃ´ng Ä‘á»§, thÃªm document extraction port thay vÃ¬ phÃ¡ v0/ghÃ©p OCR vÃ o LLM.",
+      "addBlockedBy": [
+        "P06.1"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 2,
+        "critical": false
+      }
+    },
+    {
+      "id": "P06.3",
+      "subject": "Thá»±c hiá»‡n P06 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P06 bÆ°á»›c 3",
+      "status": "pending",
+      "description": "Version prompt/model/execution/usage; minimal/redacted provider payload; strict JSON schema + business checks, malformed output fail-safe. Provider errors translated, khÃ´ng raw vendor response.",
+      "addBlockedBy": [
+        "P06.2"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 3,
+        "critical": false
+      }
+    },
+    {
+      "id": "P06.4",
+      "subject": "Thá»±c hiá»‡n P06 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P06 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "Load config/chart/source version, generate multi-line draft/explanation/warnings, validate active account/business/balance/source; AI adapter khÃ´ng cÃ³ ledger write port.",
+      "addBlockedBy": [
+        "P06.3"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 4,
+        "critical": false
+      }
+    },
+    {
+      "id": "P06.5",
+      "subject": "Thá»±c hiá»‡n P06 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P06 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "Draft edit expected_version creates revision, invalidate approvals/decisions; source revision binding, submit phase07. Dedupe source+prompt/config/rule version nhÆ°ng posting váº«n unique semantic identity. Usage actual/unknown + operational spend caps.",
+      "addBlockedBy": [
+        "P06.4"
+      ],
+      "metadata": {
+        "phase": 6,
+        "priority": "P0",
+        "effort": "10â€“17 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-06-extraction-suggestions.md",
+        "step": 5,
+        "critical": false
+      }
+    },
+    {
+      "id": "P07",
+      "subject": "Policy, review, auto vÃ  mode switching",
+      "activeForm": "Äang Policy, review, auto vÃ  mode switching",
+      "status": "pending",
+      "description": "Deliverables/acceptance: phase-07-automation-review.md",
+      "addBlockedBy": [
+        "P07.5"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md"
+      }
+    },
+    {
+      "id": "P07.1",
+      "subject": "Thá»±c hiá»‡n P07 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P07 bÆ°á»›c 1",
+      "status": "pending",
+      "description": "G4 chá»‘t allowed types/maximum amount/required validation/review conditions/effective version vá»›i accountant. ChÆ°a chá»‘t thÃ¬ auto disabled, khÃ´ng tá»± bá»‹a threshold.",
+      "addBlockedBy": [
+        "P04",
+        "P06"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md",
+        "step": 1,
+        "critical": false
+      }
+    },
+    {
+      "id": "P07.2",
+      "subject": "Thá»±c hiá»‡n P07 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P07 bÆ°á»›c 2",
+      "status": "pending",
+      "description": "Validate all Â§9 conditions source/verified/missing/duplicates/accounts/balance/period/tax/warnings/amount; persist every evaluation + reason codes; BLOCKED khÃ´ng Ä‘Æ°á»£c approve bypass.",
+      "addBlockedBy": [
+        "P07.1"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md",
+        "step": 2,
+        "critical": true
+      }
+    },
+    {
+      "id": "P07.3",
+      "subject": "Thá»±c hiá»‡n P07 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P07 bÆ°á»›c 3",
+      "status": "pending",
+      "description": "Review list/detail/edit/approve/reject/reprocess, owner only, expected source/suggestion revision, single-use reference; atomic approve+post hoáº·c persisted APPROVED binding revision, engine recheck; chá»‘ng double approve.",
+      "addBlockedBy": [
+        "P07.2"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md",
+        "step": 3,
+        "critical": true
+      }
+    },
+    {
+      "id": "P07.4",
+      "subject": "Thá»±c hiá»‡n P07 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P07 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "Settings/mode confirm/history/decisions/exceptions/pause/resume; consent+MFA step-up+optimistic version; shared automation gate locks phase04. Active jobs recheck mode/policy before commit.",
+      "addBlockedBy": [
+        "P07.3"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md",
+        "step": 4,
+        "critical": true
+      }
+    },
+    {
+      "id": "P07.5",
+      "subject": "Thá»±c hiá»‡n P07 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P07 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "Enable auto khÃ´ng bulk approve/requeue old suggestions; chá»‰ explicit re-evaluate audited. Disable/pause khÃ´ng reverse posted. Auto persist method=AUTO actor=SYSTEM policy version; manual USER/approval ref; atomic audit/outbox.",
+      "addBlockedBy": [
+        "P07.4"
+      ],
+      "metadata": {
+        "phase": 7,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-07-automation-review.md",
+        "step": 5,
+        "critical": true
+      }
+    },
+    {
+      "id": "P08",
+      "subject": "Reports, dashboard vÃ  notifications",
+      "activeForm": "Äang Reports, dashboard vÃ  notifications",
+      "status": "pending",
+      "description": "Deliverables/acceptance: phase-08-reporting-dashboard.md",
+      "addBlockedBy": [
+        "P08.6"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md"
+      }
+    },
+    {
+      "id": "P08.1",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 1",
+      "status": "pending",
+      "description": "G1 chá»‘t report P0/golden dataset: GL/TB vÃ  bá»™ máº«u tÃ i chÃ­nh cÆ¡ báº£n Ä‘Æ°á»£c chá»n. KhÃ´ng tuyÃªn bá»‘ cashflow/notes/AR/AP Ä‘áº§y Ä‘á»§ náº¿u chÆ°a Ä‘á»§ dimensions/rules. Catalog chá»‰ implemented/tested; advanced scope backlog.",
+      "addBlockedBy": [
+        "P04",
+        "P07"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 1,
+        "critical": false
+      }
+    },
+    {
+      "id": "P08.2",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 2",
+      "status": "pending",
+      "description": "Mapping accountsâ†’report lines/sign/rounding/formulas; cross-check deterministic; missing critical data blocks confirm. Async generations status/idempotency, history/draft vs confirmed, actor/time/version.",
+      "addBlockedBy": [
+        "P08.1"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 2,
+        "critical": true
+      }
+    },
+    {
+      "id": "P08.3",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 3",
+      "status": "pending",
+      "description": "Persist consistent input cutoff/config/template versions/line values/lineage sourceâ†’journalâ†’report; má»—i contribution cÃ³ amount. Export Ä‘á»c chÃ­nh snapshot, khÃ´ng query live khÃ¡c cutoff. FULL_AUTO khÃ´ng tá»± confirm/close/publish.",
+      "addBlockedBy": [
+        "P08.2"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 3,
+        "critical": false
+      }
+    },
+    {
+      "id": "P08.4",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "PDF tiáº¿ng Viá»‡t vÃ  Excel exact amounts, formula injection defense; private artifact hash/download TTL/audit. Confirmed data DB guarded khÃ´ng UPDATE/DELETE.",
+      "addBlockedBy": [
+        "P08.3"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 4,
+        "critical": false
+      }
+    },
+    {
+      "id": "P08.5",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "Dashboard posted-only period KPIs/chart/AI jobs/auto-vs-manual/pending/recent/alerts; cache key business+period+ledger version, outbox invalidation. Dá»± kiáº¿n vs chÃ­nh thá»©c label/data rÃµ.",
+      "addBlockedBy": [
+        "P08.4"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 5,
+        "critical": false
+      }
+    },
+    {
+      "id": "P08.6",
+      "subject": "Thá»±c hiá»‡n P08 bÆ°á»›c 6",
+      "activeForm": "Äang thá»±c hiá»‡n P08 bÆ°á»›c 6",
+      "status": "pending",
+      "description": "Notification outbox consumer dedupe processed/review/post/blocked/report/failure; list/read/unread/filter API bá»• sung, business scope; email khi cáº§n. Audit Â§44 immutable theo phase04.",
+      "addBlockedBy": [
+        "P08.5"
+      ],
+      "metadata": {
+        "phase": 8,
+        "priority": "P0",
+        "effort": "12â€“20 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-08-reporting-dashboard.md",
+        "step": 6,
+        "critical": true
+      }
+    },
+    {
+      "id": "P09",
+      "subject": "Frontend handoff vÃ  tÃ­ch há»£p API tháº­t",
+      "activeForm": "Äang Frontend handoff vÃ  tÃ­ch há»£p API tháº­t",
+      "status": "pending",
+      "description": "Deliverables/acceptance: phase-09-frontend-handoff.md",
+      "addBlockedBy": [
+        "P09.7"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md"
+      }
+    },
+    {
+      "id": "P09.1",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 1",
+      "status": "pending",
+      "description": "Generate client tá»« OpenAPI, auth cookie/CSRF/CORS cÃ¹ng backend; Decimal-string khÃ´ng parseFloat tÃ­nh tiá»n, timezone/date/409 versions/job polling.",
+      "addBlockedBy": [
+        "P01"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 1,
+        "critical": false
+      }
+    },
+    {
+      "id": "P09.2",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 2",
+      "status": "pending",
+      "description": "Public / /login /register /forgot-password /reset-password + email verification/MFA/profile. Onboarding /business /accounting /opening-balances /automation /confirmation: validation/draft resume/explicit opening-or-zero/mode consent/guard.",
+      "addBlockedBy": [
+        "P09.1",
+        "P02",
+        "P03.finalize"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 2,
+        "critical": true
+      }
+    },
+    {
+      "id": "P09.3",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 3",
+      "status": "pending",
+      "description": "AUTO-FE radio cards human default; difference/workflow/policy warnings/FullAuto consent checkbox/final summary/settings switch+confirmation+history/current mode; khÃ´ng há»©a bá» accountant.",
+      "addBlockedBy": [
+        "P09.2",
+        "P07"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 3,
+        "critical": false
+      }
+    },
+    {
+      "id": "P09.4",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "P0 /dashboard /documents /documents/[id] /accounting/suggestions /accounting/review /accounting/journal-entries /accounting/accounts /accounting/general-ledger /accounting/trial-balance /reports /reports/[id] /notifications /settings/profile /settings/business /settings/accounting /settings/automation. Preview/history/duplicate, review edit/approve/reject/reprocess, reversal/period-close confirmation, report drilldown/confirm/export/history.",
+      "addBlockedBy": [
+        "P09.3",
+        "P05",
+        "P06",
+        "P08"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 4,
+        "critical": false
+      }
+    },
+    {
+      "id": "P09.5",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "AppShell/Sidebar/Header/Breadcrumbs/PageTitle/UserMenu; DataTable/FilterBar/SearchBar/DateRangePicker/CurrencyDisplay/StatusBadge/FileUploader/PDFViewer/ConfirmDialog/LoadingSkeleton/EmptyState/ErrorState/NotificationBell; JournalEntryEditor/AccountSelector/DebitCreditTable/DocumentReviewPanel/AccountingSuggestionCard/ApprovalActions/LedgerTable/ReportViewer/ReportExportMenu; automation components Â§26.",
+      "addBlockedBy": [
+        "P09.4"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 5,
+        "critical": false
+      }
+    },
+    {
+      "id": "P09.6",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 6",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 6",
+      "status": "pending",
+      "description": "Vietnamese/responsive desktop+tablet/mobile basic; loading/empty/error/401/403/409/429/failed-job states, server pagination and stale edits. Backlog routes /transactions /reconciliation /copilot /integrations /billing capability-gated, khÃ´ng hiá»‡n active khi chÆ°a backend.",
+      "addBlockedBy": [
+        "P09.5"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 6,
+        "critical": true
+      }
+    },
+    {
+      "id": "P09.7",
+      "subject": "Thá»±c hiá»‡n P09 bÆ°á»›c 7",
+      "activeForm": "Äang thá»±c hiá»‡n P09 bÆ°á»›c 7",
+      "status": "pending",
+      "description": "E2E API tháº­t PG cho AC001â€“029/two modes/switch, no mock acceptance; keyboard/labels/tablet/mobile. FE implement paths tuyá»‡t Ä‘á»‘i cáº­p nháº­t sau G6; khÃ´ng ghi placeholder lÃ  file hiá»‡n cÃ³.",
+      "addBlockedBy": [
+        "P09.6"
+      ],
+      "metadata": {
+        "phase": 9,
+        "priority": "P0",
+        "effort": "12â€“22 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-09-frontend-handoff.md",
+        "step": 7,
+        "critical": false
+      }
+    },
+    {
+      "id": "P10",
+      "subject": "Kiá»ƒm Ä‘á»‹nh, váº­n hÃ nh vÃ  nghiá»‡m thu",
+      "activeForm": "Äang Kiá»ƒm Ä‘á»‹nh, váº­n hÃ nh vÃ  nghiá»‡m thu",
+      "status": "pending",
+      "description": "Deliverables/acceptance: phase-10-release-operations.md",
+      "addBlockedBy": [
+        "P10.6"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md"
+      }
+    },
+    {
+      "id": "P10.1",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 1",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 1",
+      "status": "pending",
+      "description": "Lint/format/compile/unit/integration/contract/PG migration+race; golden dataset accountant review; all P0 trace rows evidence. Commands: uv run ruff check src migrations tests; uv run ruff format --check src migrations tests; uv run pytest; uv run python -m compileall -q src migrations; uv run alembic upgrade head on test PG.",
+      "addBlockedBy": [
+        "P02",
+        "P03.foundation",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 1,
+        "critical": false
+      }
+    },
+    {
+      "id": "P10.2",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 2",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 2",
+      "status": "pending",
+      "description": "E2E XIV two modes + AC001â€“029, crash before/after vendor/commit/outbox, provider down/DLQ/manual recovery; ledger consistency/no partial state/no data loss.",
+      "addBlockedBy": [
+        "P10.1"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 2,
+        "critical": false
+      }
+    },
+    {
+      "id": "P10.3",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 3",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 3",
+      "status": "pending",
+      "description": "G7 chá»‘t workload/dataset/concurrency, measure ordinary API p95<500ms excluding AI/long jobs. Reports lá»›n async, dashboard EXPLAIN/cache invalidation/pagination; chÆ°a chá»‘t táº£i thÃ¬ chÆ°a thá»ƒ claim p95.",
+      "addBlockedBy": [
+        "P10.2"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 3,
+        "critical": false
+      }
+    },
+    {
+      "id": "P10.4",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 4",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 4",
+      "status": "pending",
+      "description": "G5 chá»‘t RPO/RTO/retention/residency; encrypted backup+restore tháº­t isolated PG/storage; verify totals/lineage/snapshots, measure recovery vs target.",
+      "addBlockedBy": [
+        "P10.3"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 4,
+        "critical": true
+      }
+    },
+    {
+      "id": "P10.5",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 5",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 5",
+      "status": "pending",
+      "description": "No public v0; HTTPS/secure session/CORS/CSRF/secret rotation/AI spend caps/malware checks/dependency+image scans; alerts queue lag/error/ledger mismatch; graceful shutdown. Runbook expand-contract migrations; rollback app khÃ´ng destructive downgrade ledger.",
+      "addBlockedBy": [
+        "P10.4"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 5,
+        "critical": false
+      }
+    },
+    {
+      "id": "P10.6",
+      "subject": "Thá»±c hiá»‡n P10 bÆ°á»›c 6",
+      "activeForm": "Äang thá»±c hiá»‡n P10 bÆ°á»›c 6",
+      "status": "pending",
+      "description": "Update deployment/architecture/code standards/roadmap khi implementation tháº­t; nghiá»‡m thu accountant+FE owner+operations. P1/P2 deferred rÃµ owner/gate; khÃ´ng claim all SRS complete.",
+      "addBlockedBy": [
+        "P10.5"
+      ],
+      "metadata": {
+        "phase": 10,
+        "priority": "P0",
+        "effort": "8â€“14 ngÃ y cÃ´ng",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-10-release-operations.md",
+        "step": 6,
+        "critical": true
+      }
+    },
+    {
+      "id": "P03.foundation",
+      "subject": "HoÃ n táº¥t config vÃ  opening draft",
+      "activeForm": "Äang hoÃ n táº¥t config vÃ  opening draft",
+      "status": "pending",
+      "description": "P03 bÆ°á»›c1â€“3; prerequisite P04, khÃ´ng Ä‘á»£i finalize.",
+      "addBlockedBy": [
+        "P03.3"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "thuá»™c P03",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md"
+      }
+    },
+    {
+      "id": "P03.finalize",
+      "subject": "XÃ¡c nháº­n opening vÃ  hoÃ n táº¥t onboarding",
+      "activeForm": "Äang xÃ¡c nháº­n opening vÃ  onboarding",
+      "status": "pending",
+      "description": "P03 bÆ°á»›c4â€“5 sau engine P04.",
+      "addBlockedBy": [
+        "P03.5"
+      ],
+      "metadata": {
+        "phase": 3,
+        "priority": "P0",
+        "effort": "thuá»™c P03",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-03-onboarding-accounting-config.md"
+      }
+    },
+    {
+      "id": "B01",
+      "subject": "Triá»ƒn khai backlog B01",
+      "activeForm": "Äang triá»ƒn khai backlog B01",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B02",
+      "subject": "Triá»ƒn khai backlog B02",
+      "activeForm": "Äang triá»ƒn khai backlog B02",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B03",
+      "subject": "Triá»ƒn khai backlog B03",
+      "activeForm": "Äang triá»ƒn khai backlog B03",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B04",
+      "subject": "Triá»ƒn khai backlog B04",
+      "activeForm": "Äang triá»ƒn khai backlog B04",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B05",
+      "subject": "Triá»ƒn khai backlog B05",
+      "activeForm": "Äang triá»ƒn khai backlog B05",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B06",
+      "subject": "Triá»ƒn khai backlog B06",
+      "activeForm": "Äang triá»ƒn khai backlog B06",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B07",
+      "subject": "Triá»ƒn khai backlog B07",
+      "activeForm": "Äang triá»ƒn khai backlog B07",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B08",
+      "subject": "Triá»ƒn khai backlog B08",
+      "activeForm": "Äang triá»ƒn khai backlog B08",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B09",
+      "subject": "Triá»ƒn khai backlog B09",
+      "activeForm": "Äang triá»ƒn khai backlog B09",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B10",
+      "subject": "Triá»ƒn khai backlog B10",
+      "activeForm": "Äang triá»ƒn khai backlog B10",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "B11",
+      "subject": "Triá»ƒn khai backlog B11",
+      "activeForm": "Äang triá»ƒn khai backlog B11",
+      "status": "pending",
+      "description": "Scope, priority, acceptance/gates chi tiáº¿t táº¡i backlog-p1-p2.md; chÆ°a Ä‘Æ°á»£c triá»ƒn khai.",
+      "addBlockedBy": [
+        "P10"
+      ],
+      "metadata": {
+        "phase": "backlog",
+        "priority": "P1/P2 theo backlog",
+        "effort": "xem báº£ng backlog",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "backlog-p1-p2.md"
+      }
+    },
+    {
+      "id": "P05.acceptance",
+      "subject": "Verify P05 external-service acceptance",
+      "activeForm": "Verifying P05 external-service acceptance",
+      "status": "pending",
+      "description": "Execute real PostgreSQL migrations/claim/reclaim/fencing and MinIO version-bound upload/promotion/download; document production IAM/encryption/retention and G5 cleanup gates. CI configuration alone is not acceptance evidence.",
+      "addBlockedBy": [
+        "P05.4"
+      ],
+      "metadata": {
+        "phase": 5,
+        "priority": "P0",
+        "effort": "within P05 estimate",
+        "planDir": "E:/FINTECH/finpilot-ai-backend/plans/20261017-srs-v2-implementation",
+        "phaseFile": "phase-05-documents-jobs.md",
+        "progressEvidence": "../reports/phase-05-progress-2026-10-18.md",
+        "critical": true
+      }
+    }
+  ]
+}
